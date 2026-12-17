@@ -7,7 +7,7 @@
     "test": "tests"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "jest"
   },
   "repository": {
     "type": "git",
@@ -20,5 +20,8 @@
   "bugs": {
     "url": "https://github.com/KOSYSH/ci-testing-lab/issues"
   },
-  "homepage": "https://github.com/KOSYSH/ci-testing-lab#readme"
+  "homepage": "https://github.com/KOSYSH/ci-testing-lab#readme",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
 }
