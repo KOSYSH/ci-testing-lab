@@ -1,0 +1,24 @@
+{
+  "name": "ci-testing-lab",
+  "version": "1.0.0",
+  "description": "Lab 6 — calculatrice et tests Jest",
+  "main": "src/calculator.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KOSYSH/ci-testing-lab.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/KOSYSH/ci-testing-lab/issues"
+  },
+  "homepage": "https://github.com/KOSYSH/ci-testing-lab#readme"
+}
