@@ -9,3 +9,7 @@ describe('Calculator', () => {
     expect(subtract(10, 4)).toBe(6);
   });
 });
+
+test('multiplication non implémentée doit échouer', () => {
+  expect(multiply(2, 3)).toBe(6);
+});
